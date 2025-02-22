@@ -2,7 +2,7 @@
 
 For this project, I am using Git, with the repository available on GitHub. Git is a distributed version control system (DVCS) enabling numerous developers to collaborate on a project at the same time, whereas GitHub offers a collaborative space to efficiently manage Git repositories. 
 
-##3 Main Reasons to Opt for Git and GitHub 
+## 3 Main Reasons to Opt for Git and GitHub 
 
 ### Distributed System: 
 
